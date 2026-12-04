@@ -1,0 +1,20 @@
+{
+  "name": "cantools",
+  "package": "cantools",
+  "version": "1.0.0",
+  "title": "مكتبة cantools — مكتبة cantools للغة APL للغة APL",
+  "description": "مكتبة cantools للغة APL. كلمات عربية للغة APL تلف حزمة cantools.",
+  "entry": "cantools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cantools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cantools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cantools"
+}
